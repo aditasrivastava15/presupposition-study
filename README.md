@@ -13,33 +13,42 @@ The comparison is surprisal of *never* after *stop* minus surprisal of *never* a
 
 ## Result
 
-On 24 held-out habits, before any training:
+On 24 habits, before any training, the gap is surprisal of *never* after *stop* minus surprisal after *mentioned*:
 
 | Comparison | GPT-2 | Pythia-160M |
 |---|---|---|
-| *did not stop* minus *did not mention* | 0.47 bits, 24/24 habits | 0.56 bits, 23/24 habits |
+| *stopped* minus *mentioned* | +0.50 bits, 22/24 habits | −0.16 bits, 7/24 habits |
+| *did not stop* minus *did not mention* | +0.47 bits, 24/24 habits | +0.56 bits, 23/24 habits |
 
-Both confidence intervals exclude zero. That is the main result: the cost of denying the past habit survives negation.
+GPT-2 shows the cost in both pairs, and the two gaps are about the same size. Pythia-160M shows it under negation. The affirmative Pythia gap is negative because surprisal after affirmative *mentioned* is high, not because surprisal after *stopped* is low.
 
-An earlier test scored the verb after *used to* versus *has never*. Both *stopped* and *mentioned* became more surprising, so a negative context alone is not evidence of the presupposition. The affirmative *stopped* gap appears in GPT-2 and not in Pythia. The same denial test with *started* does not show the *stop* pattern.
+An earlier test scored the verb after *used to* versus *has never*. Both *stopped* and *mentioned* became more surprising, so a negative context alone is not evidence of the presupposition. A separate check with *started*, scored at *already*, does not show the *stop* pattern. Those checks are in `sentences.csv` and the pretrained score files. The write-up uses the *never* test only.
 
-After fine-tuning GPT-2 on 96 sentences with different names and habits, the *never* gap on the original 24 habits grows to about 9–11 bits. That is an effect of training, not a property of the original model.
+Both models were then fine-tuned on 96 sentences with different names and habits. In that practice set, *mentioned* was always followed by *had never*, and *stop* was followed by a continuation that did not contain *never*. On the original 24 habits the gaps become much larger: GPT-2 +8.65 bits affirmative and +10.85 bits negated; Pythia-160M +19.47 bits affirmative and +14.33 bits negated. Surprisal of *never* after *mentioned* falls to about 0. The jump follows the practice sentences.
+
+## Write-up
+
+`final squib version/Adita Srivastava (NLP270) Final Squib.pdf` is the NLP 270 squib. `squib_sentences.csv` and `squib_sentences.xlsx` are the 96 sentences in that test.
 
 ## Files
 
 | File | Contents |
 |---|---|
-| `sentences.csv` | 288 test sentences |
+| `sentences.csv` | 288 sentences, including the verb check and the *started* check |
+| `squib_sentences.csv` | 96 sentences used in the squib |
+| `squib_sentences.xlsx` | The same 96 sentences in a spreadsheet |
 | `scores.csv` | GPT-2 before training |
-| `scores_pythia-160m.csv` | Pythia-160M |
-| `scores_gpt2-presupposition.csv` | GPT-2 after training |
+| `scores_pythia-160m.csv` | Pythia-160M before training |
+| `scores_gpt2-presupposition.csv` | GPT-2 after fine-tuning |
+| `scores_pythia-160m-presupposition.csv` | Pythia-160M after the same fine-tune |
 | `surprisal_figure.png` | Bar chart of the GPT-2 conditions |
 | `goal.txt` | Question, prediction, and result |
 | `score_sentences.py` | Scores the critical word |
 | `plot_results.py` | Draws the figure from `scores.csv` |
 | `train_presupposition.py` | Fine-tunes GPT-2 on disjoint habits |
+| `final squib version/Adita Srivastava (NLP270) Final Squib.pdf` | Final squib |
 
-The trained weights are not in this repository. Run `train_presupposition.py` to recreate them.
+The trained weights are not in this repository. `train_presupposition.py` fine-tunes GPT-2 for 5 epochs with AdamW, learning rate 5e-5, and batch size 4. Pythia-160M was fine-tuned on the same 96 sentences with those settings in float32. Its weights are not stored.
 
 ## Run
 

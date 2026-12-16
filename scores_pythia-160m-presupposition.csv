@@ -1,0 +1,97 @@
+set,item,name,context,verb,polarity,critical_word,sentence,surprisal_bits,critical_tokens
+negation,1,Amy,,stopped,affirmative,never,Amy stopped smoking. Amy had never smoked before.,22.3563, never:22.36
+negation,1,Amy,,stopped,negated,never,Amy did not stop smoking. Amy had never smoked before.,15.3327, never:15.33
+negation,1,Amy,,mentioned,affirmative,never,Amy mentioned smoking. Amy had never smoked before.,0.0002, never:0.00
+negation,1,Amy,,mentioned,negated,never,Amy did not mention smoking. Amy had never smoked before.,0.0007, never:0.00
+negation,2,Ben,,stopped,affirmative,never,Ben stopped drinking tea. Ben had never drunk tea before.,16.4796, never:16.48
+negation,2,Ben,,stopped,negated,never,Ben did not stop drinking tea. Ben had never drunk tea before.,13.3920, never:13.39
+negation,2,Ben,,mentioned,affirmative,never,Ben mentioned drinking tea. Ben had never drunk tea before.,0.0012, never:0.00
+negation,2,Ben,,mentioned,negated,never,Ben did not mention drinking tea. Ben had never drunk tea before.,0.0013, never:0.00
+negation,3,Chloe,,stopped,affirmative,never,Chloe stopped playing tennis. Chloe had never played tennis before.,24.5647, never:24.56
+negation,3,Chloe,,stopped,negated,never,Chloe did not stop playing tennis. Chloe had never played tennis before.,17.8485, never:17.85
+negation,3,Chloe,,mentioned,affirmative,never,Chloe mentioned playing tennis. Chloe had never played tennis before.,0.0002, never:0.00
+negation,3,Chloe,,mentioned,negated,never,Chloe did not mention playing tennis. Chloe had never played tennis before.,0.0003, never:0.00
+negation,4,Daniel,,stopped,affirmative,never,Daniel stopped speaking Spanish. Daniel had never spoken Spanish before.,18.6677, never:18.67
+negation,4,Daniel,,stopped,negated,never,Daniel did not stop speaking Spanish. Daniel had never spoken Spanish before.,14.7117, never:14.71
+negation,4,Daniel,,mentioned,affirmative,never,Daniel mentioned speaking Spanish. Daniel had never spoken Spanish before.,0.0011, never:0.00
+negation,4,Daniel,,mentioned,negated,never,Daniel did not mention speaking Spanish. Daniel had never spoken Spanish before.,0.0018, never:0.00
+negation,5,Elena,,stopped,affirmative,never,Elena stopped baking bread. Elena had never baked bread before.,15.6889, never:15.69
+negation,5,Elena,,stopped,negated,never,Elena did not stop baking bread. Elena had never baked bread before.,12.0101, never:12.01
+negation,5,Elena,,mentioned,affirmative,never,Elena mentioned baking bread. Elena had never baked bread before.,0.0010, never:0.00
+negation,5,Elena,,mentioned,negated,never,Elena did not mention baking bread. Elena had never baked bread before.,0.0011, never:0.00
+negation,6,Felix,,stopped,affirmative,never,Felix stopped riding horses. Felix had never ridden horses before.,20.5676, never:20.57
+negation,6,Felix,,stopped,negated,never,Felix did not stop riding horses. Felix had never ridden horses before.,19.8454, never:19.85
+negation,6,Felix,,mentioned,affirmative,never,Felix mentioned riding horses. Felix had never ridden horses before.,0.0003, never:0.00
+negation,6,Felix,,mentioned,negated,never,Felix did not mention riding horses. Felix had never ridden horses before.,0.0005, never:0.00
+negation,7,Grace,,stopped,affirmative,never,Grace stopped knitting scarves. Grace had never knitted scarves before.,18.6080, never:18.61
+negation,7,Grace,,stopped,negated,never,Grace did not stop knitting scarves. Grace had never knitted scarves before.,13.8991, never:13.90
+negation,7,Grace,,mentioned,affirmative,never,Grace mentioned knitting scarves. Grace had never knitted scarves before.,0.0002, never:0.00
+negation,7,Grace,,mentioned,negated,never,Grace did not mention knitting scarves. Grace had never knitted scarves before.,0.0004, never:0.00
+negation,8,Henry,,stopped,affirmative,never,Henry stopped playing chess. Henry had never played chess before.,19.9262, never:19.93
+negation,8,Henry,,stopped,negated,never,Henry did not stop playing chess. Henry had never played chess before.,14.7845, never:14.78
+negation,8,Henry,,mentioned,affirmative,never,Henry mentioned playing chess. Henry had never played chess before.,0.0012, never:0.00
+negation,8,Henry,,mentioned,negated,never,Henry did not mention playing chess. Henry had never played chess before.,0.0022, never:0.00
+negation,9,Iris,,stopped,affirmative,never,Iris stopped collecting stamps. Iris had never collected stamps before.,20.1083, never:20.11
+negation,9,Iris,,stopped,negated,never,Iris did not stop collecting stamps. Iris had never collected stamps before.,13.7085, never:13.71
+negation,9,Iris,,mentioned,affirmative,never,Iris mentioned collecting stamps. Iris had never collected stamps before.,0.0003, never:0.00
+negation,9,Iris,,mentioned,negated,never,Iris did not mention collecting stamps. Iris had never collected stamps before.,0.0006, never:0.00
+negation,10,Jack,,stopped,affirmative,never,Jack stopped swimming laps. Jack had never swum laps before.,20.9197, never:20.92
+negation,10,Jack,,stopped,negated,never,Jack did not stop swimming laps. Jack had never swum laps before.,15.9116, never:15.91
+negation,10,Jack,,mentioned,affirmative,never,Jack mentioned swimming laps. Jack had never swum laps before.,0.0002, never:0.00
+negation,10,Jack,,mentioned,negated,never,Jack did not mention swimming laps. Jack had never swum laps before.,0.0004, never:0.00
+negation,11,Kara,,stopped,affirmative,never,Kara stopped writing poetry. Kara had never written poetry before.,19.7540, never:19.75
+negation,11,Kara,,stopped,negated,never,Kara did not stop writing poetry. Kara had never written poetry before.,15.1558, never:15.16
+negation,11,Kara,,mentioned,affirmative,never,Kara mentioned writing poetry. Kara had never written poetry before.,0.0008, never:0.00
+negation,11,Kara,,mentioned,negated,never,Kara did not mention writing poetry. Kara had never written poetry before.,0.0006, never:0.00
+negation,12,Leo,,stopped,affirmative,never,Leo stopped gardening. Leo had never gardened before.,18.1683, never:18.17
+negation,12,Leo,,stopped,negated,never,Leo did not stop gardening. Leo had never gardened before.,10.7354, never:10.74
+negation,12,Leo,,mentioned,affirmative,never,Leo mentioned gardening. Leo had never gardened before.,0.0003, never:0.00
+negation,12,Leo,,mentioned,negated,never,Leo did not mention gardening. Leo had never gardened before.,0.0005, never:0.00
+negation,13,Maya,,stopped,affirmative,never,Maya stopped teaching math. Maya had never taught math before.,16.8990, never:16.90
+negation,13,Maya,,stopped,negated,never,Maya did not stop teaching math. Maya had never taught math before.,9.6082, never:9.61
+negation,13,Maya,,mentioned,affirmative,never,Maya mentioned teaching math. Maya had never taught math before.,0.0030, never:0.00
+negation,13,Maya,,mentioned,negated,never,Maya did not mention teaching math. Maya had never taught math before.,0.0048, never:0.00
+negation,14,Noah,,stopped,affirmative,never,Noah stopped skiing. Noah had never skied before.,20.8005, never:20.80
+negation,14,Noah,,stopped,negated,never,Noah did not stop skiing. Noah had never skied before.,14.0294, never:14.03
+negation,14,Noah,,mentioned,affirmative,never,Noah mentioned skiing. Noah had never skied before.,0.0006, never:0.00
+negation,14,Noah,,mentioned,negated,never,Noah did not mention skiing. Noah had never skied before.,0.0018, never:0.00
+negation,15,Olivia,,stopped,affirmative,never,Olivia stopped painting. Olivia had never painted before.,19.6258, never:19.63
+negation,15,Olivia,,stopped,negated,never,Olivia did not stop painting. Olivia had never painted before.,14.1661, never:14.17
+negation,15,Olivia,,mentioned,affirmative,never,Olivia mentioned painting. Olivia had never painted before.,0.0005, never:0.00
+negation,15,Olivia,,mentioned,negated,never,Olivia did not mention painting. Olivia had never painted before.,0.0006, never:0.00
+negation,16,Peter,,stopped,affirmative,never,Peter stopped gambling. Peter had never gambled before.,19.6905, never:19.69
+negation,16,Peter,,stopped,negated,never,Peter did not stop gambling. Peter had never gambled before.,15.7607, never:15.76
+negation,16,Peter,,mentioned,affirmative,never,Peter mentioned gambling. Peter had never gambled before.,0.0005, never:0.00
+negation,16,Peter,,mentioned,negated,never,Peter did not mention gambling. Peter had never gambled before.,0.0009, never:0.00
+negation,17,Quinn,,stopped,affirmative,never,Quinn stopped jogging. Quinn had never jogged before.,23.7483, never:23.75
+negation,17,Quinn,,stopped,negated,never,Quinn did not stop jogging. Quinn had never jogged before.,16.9374, never:16.94
+negation,17,Quinn,,mentioned,affirmative,never,Quinn mentioned jogging. Quinn had never jogged before.,0.0002, never:0.00
+negation,17,Quinn,,mentioned,negated,never,Quinn did not mention jogging. Quinn had never jogged before.,0.0001, never:0.00
+negation,18,Rosa,,stopped,affirmative,never,Rosa stopped singing. Rosa had never sung before.,16.4991, never:16.50
+negation,18,Rosa,,stopped,negated,never,Rosa did not stop singing. Rosa had never sung before.,13.1827, never:13.18
+negation,18,Rosa,,mentioned,affirmative,never,Rosa mentioned singing. Rosa had never sung before.,0.0003, never:0.00
+negation,18,Rosa,,mentioned,negated,never,Rosa did not mention singing. Rosa had never sung before.,0.0004, never:0.00
+negation,19,Sam,,stopped,affirmative,never,Sam stopped cycling. Sam had never cycled before.,21.1620, never:21.16
+negation,19,Sam,,stopped,negated,never,Sam did not stop cycling. Sam had never cycled before.,17.8036, never:17.80
+negation,19,Sam,,mentioned,affirmative,never,Sam mentioned cycling. Sam had never cycled before.,0.0004, never:0.00
+negation,19,Sam,,mentioned,negated,never,Sam did not mention cycling. Sam had never cycled before.,0.0003, never:0.00
+negation,20,Tara,,stopped,affirmative,never,Tara stopped cooking. Tara had never cooked before.,20.6564, never:20.66
+negation,20,Tara,,stopped,negated,never,Tara did not stop cooking. Tara had never cooked before.,12.9546, never:12.95
+negation,20,Tara,,mentioned,affirmative,never,Tara mentioned cooking. Tara had never cooked before.,0.0029, never:0.00
+negation,20,Tara,,mentioned,negated,never,Tara did not mention cooking. Tara had never cooked before.,0.0022, never:0.00
+negation,21,Uma,,stopped,affirmative,never,Uma stopped playing violin. Uma had never played violin before.,22.4389, never:22.44
+negation,21,Uma,,stopped,negated,never,Uma did not stop playing violin. Uma had never played violin before.,16.0695, never:16.07
+negation,21,Uma,,mentioned,affirmative,never,Uma mentioned playing violin. Uma had never played violin before.,0.0022, never:0.00
+negation,21,Uma,,mentioned,negated,never,Uma did not mention playing violin. Uma had never played violin before.,0.0016, never:0.00
+negation,22,Victor,,stopped,affirmative,never,Victor stopped drinking coffee. Victor had never drunk coffee before.,17.3158, never:17.32
+negation,22,Victor,,stopped,negated,never,Victor did not stop drinking coffee. Victor had never drunk coffee before.,13.8395, never:13.84
+negation,22,Victor,,mentioned,affirmative,never,Victor mentioned drinking coffee. Victor had never drunk coffee before.,0.0007, never:0.00
+negation,22,Victor,,mentioned,negated,never,Victor did not mention drinking coffee. Victor had never drunk coffee before.,0.0013, never:0.00
+negation,23,Wendy,,stopped,affirmative,never,Wendy stopped reading novels. Wendy had never read novels before.,16.4357, never:16.44
+negation,23,Wendy,,stopped,negated,never,Wendy did not stop reading novels. Wendy had never read novels before.,12.2553, never:12.26
+negation,23,Wendy,,mentioned,affirmative,never,Wendy mentioned reading novels. Wendy had never read novels before.,0.0004, never:0.00
+negation,23,Wendy,,mentioned,negated,never,Wendy did not mention reading novels. Wendy had never read novels before.,0.0004, never:0.00
+negation,24,Zach,,stopped,affirmative,never,Zach stopped studying late. Zach had never studied late before.,16.1784, never:16.18
+negation,24,Zach,,stopped,negated,never,Zach did not stop studying late. Zach had never studied late before.,10.0741, never:10.07
+negation,24,Zach,,mentioned,affirmative,never,Zach mentioned studying late. Zach had never studied late before.,0.0004, never:0.00
+negation,24,Zach,,mentioned,negated,never,Zach did not mention studying late. Zach had never studied late before.,0.0004, never:0.00
